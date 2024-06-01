@@ -6,7 +6,7 @@ The following call is made:
   * _Get list of calendars_
 * (GET) URL: https://graph.microsoft.com/v1.0/me/calendars/{obscure_guid} 
   * {'params': None, 'headers': {}, 'allow_redirects': True, 'verify': True}
-  * _Need to identify what is triggering this call - could be HA core_
+  * _Get the base calendar to setup for future calls_
 
 # Every 30 seconds:
 * (GET) URL: https://graph.microsoft.com/v1.0/me/calendars/{obscure_guid}
