@@ -16,7 +16,7 @@ At the moment this is just a jotter for documenting how the various components w
 * ToDo/Tasks
   * Entities - ToDo
   * Services - New/Update/Delete/Complete
-* Email
+* Mail
   * Entities - Email/Query (maybe merged)
   * Services - Notify/Auto Reply Enable/Auto Reply Disable
 * Teams
