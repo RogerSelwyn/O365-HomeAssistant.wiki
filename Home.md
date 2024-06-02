@@ -13,8 +13,8 @@ At the moment this is just a jotter for documenting how the various components w
 * [Calendar](https://github.com/RogerSelwyn/MS365-Calendar)
   * Entities - Calendar
   * Services - Create/Modify/Remove/Respond
-* ToDo/Tasks
-  * Entities - ToDo
+* [To-Do/Tasks](https://github.com/RogerSelwyn/MS365-ToDo)
+  * Entities - To-Do
   * Services - New/Update/Delete/Complete
 * Mail
   * Entities - Email/Query (maybe merged)
