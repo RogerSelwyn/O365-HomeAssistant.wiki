@@ -8,7 +8,7 @@ At the moment this is just a jotter for documenting how the various components w
 * [[Start Up]]
 * [[Authentication/Token Management]]
 * [[MS Calendar]]
-* [[MS To Do | MS ToDo]]
+* [[MS To Do]]
 
 # New Integrations Structure
 * [Calendar](https://github.com/RogerSelwyn/MS365-Calendar)
