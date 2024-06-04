@@ -17,8 +17,8 @@ At the moment this is just a jotter for documenting how the various components w
 * [To-Do/Tasks](https://github.com/RogerSelwyn/MS365-ToDo)
   * Entities - To-Do
   * Services - New/Update/Delete/Complete
-* Mail
-  * Entities - Email/Query (maybe merged)
+* [Mail](https://github.com/RogerSelwyn/MS365-ToDo)
+  * Entities - Mail/Auto Reply
   * Services - Notify/Auto Reply Enable/Auto Reply Disable
 * Teams
   * Entities - Chat/Status
