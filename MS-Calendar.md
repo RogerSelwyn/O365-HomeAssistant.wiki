@@ -14,4 +14,4 @@ The following calls are made:
   * _Get Today for HA core_
 * (GET) URL: https://graph.microsoft.com/v1.0/me/calendars/{obscure_guid}
   * {'params': {'$top': 999, 'startDateTime': '2024-06-01T10:11:52.003033+00:00', 'endDateTime': '2024-06-03T10:11:52.003040+00:00', '$select': 'seriesMasterId,location,showAs,end,categories,attendees,start,sensitivity,body,isAllDay,subject'}, 'headers': {}, 'allow_redirects': True, 'verify': True}
-  * _Get required events within offsets - 0 --> 48 - for `data` attribute_
+  * _Get required events within offsets - (0-48) - for `data` attribute_
