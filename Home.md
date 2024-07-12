@@ -10,6 +10,7 @@ At the moment this is just a jotter for documenting how the various components w
 * [[MS Calendar]]
 * [[MS To Do]]
 * [[MS Mail]]
+* [[MS Teams]]
 
 # New Integrations Structure
 * [Calendar](https://github.com/RogerSelwyn/MS365-Calendar)
