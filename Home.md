@@ -21,7 +21,7 @@ At the moment this is just a jotter for documenting how the various components w
 * [Mail](https://github.com/RogerSelwyn/MS365-ToDo)
   * Entities - Mail/Auto Reply
   * Services - Notify/Auto Reply Enable/Auto Reply Disable
-* Teams
+* [Teams](https://github.com/RogerSelwyn/MS365-Teams)
   * Entities - Chat/Status
   * Services - Send Chat Message/Update User Status/Update User Preferred Status
 
