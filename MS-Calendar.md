@@ -14,6 +14,6 @@ The following calls are made:
   * _Get required events within offsets including todays events for HA core - (0-48) - for `data` attribute_
 
 # HA Core Calendar or other GUI card:
-* (GET) URL: https://graph.microsoft.com/v1.0/me/calendars/A{obscure_guid}/calendarView
+* (GET) URL: https://graph.microsoft.com/v1.0/me/calendars/{obscure_guid}/calendarView
   * {'params': {'$top': 999, 'startDateTime': '2025-01-27T00:00:00+00:00', 'endDateTime': '2025-03-10T00:00:00+00:00', '$select': 'categories,seriesMasterId,showAs,attendees,reminderMinutesBeforeStart,start,body,end,location,isAllDay,subject,isReminderOn,sensitivity'}, 'headers': {}, 'allow_redirects': True}
   * _Calendar pane requests data from a few days before start of month to a few days after end of month_
