@@ -1,7 +1,7 @@
 # Start up
 
 The following calls are made:
-* (GET) URL: https://graph.microsoft.com/v1.0/me/calendars
+* (GET) URL: https://graph.microsoft.com/v1.0/me/calendars?%24top=50
   * {'params': None, 'headers': {}, 'allow_redirects': True, 'verify': True}
   * _Get list of calendars_
 * (GET) URL: https://graph.microsoft.com/v1.0/me/calendars/{obscure_guid} 
