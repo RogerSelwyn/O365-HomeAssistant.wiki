@@ -1,4 +1,4 @@
-Welcome to the MS365-HomeAssistant wiki!
+Welcome to the O365-HomeAssistant wiki!
 
 User documentation can be found here - [O365 Documentation](https://rogerselwyn.github.io/O365-HomeAssistant/)
 
